@@ -100,12 +100,13 @@ header {
 
 .hero-description {
     max-width: 550px;
+    width: 100%;
     font-size: 17px;
     line-height: 1.9;
-    margin-bottom: 35px;
+    margin: 0 auto 35px;
     color: #806B5B;
+    text-align: center;
 }
-
 .hero-buttons {
     display: flex;
     gap: 18px;
