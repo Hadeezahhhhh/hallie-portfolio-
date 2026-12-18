@@ -47,13 +47,16 @@ header {
 .nav-links {
     display: flex;
     list-style: none;
-    gap: 30px;
+    gap: 20px;
+    align-items: center;
+    flex-wrap: wrap;
 }
 
 .nav-links a {
     text-decoration: none;
     color: #5B4537;
-    font-size: 14px;
+    font-size: 13px;
+    font-weight: 500;
     transition: 0.3s;
 }
 
