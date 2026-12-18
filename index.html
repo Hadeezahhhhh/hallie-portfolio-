@@ -251,5 +251,19 @@
     <a href="https://www.linkedin.com/in/aliyu-abddullahi-904942384/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
 </footer>
 <a href="#home" class="back-to-top">↑</a>
+<script>
+const menuToggle = document.getElementById("menu-toggle");
+const navLinks = document.getElementById("nav-links");
+
+menuToggle.addEventListener("click", function () {
+    navLinks.classList.toggle("active");
+});
+
+navLinks.querySelectorAll("a").forEach(function (link) {
+    link.addEventListener("click", function () {
+        navLinks.classList.remove("active");
+    });
+});
+</script>
 </body>
 </html>
