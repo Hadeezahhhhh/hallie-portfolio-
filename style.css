@@ -1,0 +1,20 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: #F5F0E8;
+    color: #3E2C23;
+}
+
+h1 {
+    font-size: 42px;
+    color: #4A3025;
+}
+
+p {
+    color: #806B5B;
+}
