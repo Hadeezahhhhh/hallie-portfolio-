@@ -18,3 +18,45 @@ h1 {
 p {
     color: #806B5B;
 }
+
+/* NAVIGATION BAR */
+
+header {
+    padding: 25px 8%;
+    background-color: #F5F0E8;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #4A3025;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #A47755;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #5B4537;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #A47755;
+}
