@@ -295,3 +295,59 @@ header {
         padding: 30px;
     }
 }
+
+/* SKILLS SECTION */
+
+.skills {
+    padding: 100px 8%;
+    background-color: #EAE1D5;
+}
+
+.skills-heading {
+    margin-bottom: 45px;
+}
+
+.skills-heading h2 {
+    font-size: 48px;
+    font-weight: normal;
+    margin: 15px 0;
+}
+
+.skills-heading h2 span {
+    color: #A47755;
+    font-style: italic;
+}
+
+.skills-heading > p:last-child {
+    color: #806B5B;
+    line-height: 1.8;
+}
+
+.skills-list {
+    max-width: 850px;
+}
+
+.skill-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 23px 0;
+    border-bottom: 1px solid #CBB9A6;
+    color: #4A3025;
+    font-size: 17px;
+}
+
+.skill-item span:last-child {
+    color: #A47755;
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    .skills-heading h2 {
+        font-size: 38px;
+    }
+
+    .skill-item {
+        font-size: 15px;
+    }
+}
