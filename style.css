@@ -795,3 +795,67 @@ section {
         height: 350px;
     }
 }
+
+/* HAST CENTRED EDITORIAL LAYOUT */
+
+.hero {
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-tag,
+.hero h1,
+.hero-description {
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.hero-buttons {
+    justify-content: center;
+}
+
+.about-heading,
+.services-heading,
+.skills-heading,
+.experience-heading,
+.education-heading,
+.projects-heading {
+    text-align: center;
+}
+
+.about-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.about-image img {
+    display: block;
+    margin: 0 auto;
+}
+
+.about-content {
+    margin: 0 auto;
+    text-align: center;
+}
+
+.services-grid,
+.skills-list {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.experience-card,
+.education-card {
+    max-width: 850px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+    border-left: none;
+    border-top: 3px solid #A47755;
+}
+
+.contact-content {
+    text-align: center;
+}
