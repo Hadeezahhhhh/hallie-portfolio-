@@ -734,3 +734,20 @@ section {
 .footer a:hover {
     color: #FFFFFF;
 }
+/* CONTACT AND FOOTER SPACING FIX */
+
+.contact {
+    padding-top: 120px;
+    padding-bottom: 120px;
+    margin-bottom: 0;
+}
+
+.contact-content {
+    padding: 20px 0 35px;
+}
+
+.footer {
+    padding-top: 45px;
+    padding-bottom: 45px;
+    margin-top: 0;
+}
