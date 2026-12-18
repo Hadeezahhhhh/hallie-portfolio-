@@ -182,3 +182,42 @@ header {
         padding: 13px 20px;
     }
 }
+
+/* ABOUT SECTION */
+
+.about {
+    padding: 100px 8%;
+    background-color: #EAE1D5;
+}
+
+.about-heading {
+    margin-bottom: 45px;
+}
+
+.section-label {
+    color: #A47755;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+}
+
+.about-heading h2 {
+    font-size: 55px;
+    font-weight: normal;
+}
+
+.about-heading h2 span {
+    color: #A47755;
+    font-style: italic;
+}
+
+.about-content {
+    max-width: 750px;
+}
+
+.about-content p {
+    font-size: 17px;
+    line-height: 2;
+    color: #705847;
+    margin-bottom: 20px;
+}
