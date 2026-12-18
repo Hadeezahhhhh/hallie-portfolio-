@@ -543,3 +543,35 @@ header {
         padding: 25px 20px;
     }
 }
+/* EDUCATION ALIGNMENT FIX */
+.education-heading,
+.education-card {
+    width: 100%;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.education-card {
+    display: block;
+    width: 100%;
+}
+
+.education {
+    width: 100%;
+}
+
+.education-heading {
+    margin-bottom: 45px;
+}
+
+@media(max-width:768px) {
+    .education {
+        padding: 70px 6%;
+    }
+
+    .education-card {
+        width: 100%;
+        padding: 25px 20px;
+    }
+}
