@@ -60,3 +60,79 @@ header {
 .nav-links a:hover {
     color: #A47755;
 }
+
+/* HERO SECTION */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 80px 8%;
+    background-color: #F5F0E8;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero-tag {
+    color: #A47755;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 7vw, 82px);
+    line-height: 1.1;
+    font-weight: normal;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    display: block;
+    color: #A47755;
+    font-style: italic;
+}
+
+.hero-description {
+    max-width: 550px;
+    font-size: 17px;
+    line-height: 1.9;
+    margin-bottom: 35px;
+    color: #806B5B;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.btn-primary,
+.btn-secondary {
+    display: inline-block;
+    padding: 15px 28px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background-color: #4A3025;
+    color: #FFFFFF;
+}
+
+.btn-primary:hover {
+    background-color: #A47755;
+}
+
+.btn-secondary {
+    border: 1px solid #4A3025;
+    color: #4A3025;
+}
+
+.btn-secondary:hover {
+    background-color: #4A3025;
+    color: #FFFFFF;
+}
