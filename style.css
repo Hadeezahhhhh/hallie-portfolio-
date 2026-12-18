@@ -900,3 +900,27 @@ section {
         display: flex;
     }
 }
+@media (max-width: 768px) {
+    .navbar {
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo {
+        font-size: 32px;
+    }
+
+    .menu-toggle {
+        font-size: 32px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+}
